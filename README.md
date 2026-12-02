@@ -65,7 +65,7 @@
 
 
 ## 화면
-
+(수정필요)
 <img src="img/screenshot.png" width="100%" />
 
 
